@@ -1,0 +1,44 @@
+- HOOK
+- import React, {useState} from 'react'
+- import React, {useEffect} from 'react' 
+- https://api.github.com/users
+- import { useParams } from 'react-router-dom'
+- import { Link } from 'react-router-dom'
+- useNavigate
+- import { useSearchParams } from 'react-router-dom'
+- import React, {lazy, Suspense} from 'react'
+- const Home = lazy(() => import('./Home'))
+- import * as Yup from 'yup' 
+- npx create-react-app then name 
+
+	
+	
+		 (REACT ROUTER) 
+- in react design telvand is too good 
+- There is three webside for design 1.semantic ui 2.bootstrap 3.material ui
+- mui data table 
+- we use now semantic ui for react this is one of the inferior (kamter) frame work sir not recomend this sir recomend bootstrap
+- https://randomuser.me/portraits/women/22.jpg  
+
+- ROUTER
+- search rect router 6 5 is not working 
+- npm i react-router-dom // in Next.js this library ailready installed we don't need to installed 
+- Routing have two side one client side and server side 
+- in React we use client side 
+- WE easly get search parameters 
+- console.log(Object.fromEntries([...searchParams]));
+
+- FORMIK React form with out tears
+- import {useFormik} from 'formik'
+- YUP This is a validation library 
+
+this three type of server we use in developing 
+1 web server
+2 staging server 
+3 production server 
+
+-npm run build
+- npm install serve -D
+
+
+

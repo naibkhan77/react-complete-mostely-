@@ -1,0 +1,10 @@
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* Align items to the start of the flex container (left) */
+  }
+  
+  .ui.card {
+    margin: 10px; /* Add margin between cards */
+  }
+  

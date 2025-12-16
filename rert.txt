@@ -1,0 +1,9 @@
+      // Fetch rooms from the server using axios
+      axios.get('http://localhost:3001/api/adminPanel/rooms/allrooms', {
+        headers: {
+              token: token
+        },
+      })
+      .then(response => {
+        console.log(response.data)
+      })

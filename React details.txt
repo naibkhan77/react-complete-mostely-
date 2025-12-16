@@ -1,0 +1,7 @@
+Implicit vs Explicit Return
+-> Implicit:  return statements make use of Parentheses  () when we use (Explicit) then we use must               return
+-> Explicit : :  return statements make use of Parentheses  {} when we use (implicit)
+	
+WHAT US ROUTERS
+->  React Router is a popular routing library for React applications that allows you to manage navigation and state based on the URL. It provides a set of components and hooks to help you define routes, handle navigation, and manage application state when users interact with different parts of a web application.
+-> Npm i react-router-dom 
